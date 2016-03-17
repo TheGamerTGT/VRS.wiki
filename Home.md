@@ -1,1 +1,0 @@
-Willkommen zum VRS(Virus) Wiki hier werden dir Bestimmte Informationen mitgeteilt.
